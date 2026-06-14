@@ -1,0 +1,3773 @@
+[
+  {
+    "type": "order_failed",
+    "pair": "BSWUSDT",
+    "side": "buy",
+    "order_type": "market_order",
+    "error_code": 400,
+    "error_message": "Quantity should be greater than 100.0",
+    "price": 0.0173,
+    "quantity": 57.8,
+    "timestamp": "2026-01-19 20:06:47"
+  },
+  {
+    "type": "order_failed",
+    "pair": "BSWUSDT",
+    "side": "buy",
+    "order_type": "market_order",
+    "error_code": 400,
+    "error_message": "Quantity should be greater than 100.0",
+    "price": 0.0173,
+    "quantity": 57.8,
+    "timestamp": "2026-01-19 20:11:24"
+  },
+  {
+    "type": "order_failed",
+    "pair": "BSWUSDT",
+    "side": "buy",
+    "order_type": "market_order",
+    "error_code": 400,
+    "error_message": "Quantity should be greater than 100.0",
+    "price": 0.0173,
+    "quantity": 57.8,
+    "timestamp": "2026-01-19 20:16:02"
+  },
+  {
+    "type": "info",
+    "message": "Trading bot stopped by user",
+    "final_positions": {
+      "PYTH_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AVAIL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AIOZ_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SHRAP_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XYO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DMTR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "VVV_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BCUT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ZCX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SIGN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BAN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MEW_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AERGO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MAVIA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XPRT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "EGO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "REACT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TEL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PLUME_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "E4C_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SIDUS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TOSHI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CTC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LYX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "0G_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "OTK_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XTM_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AKT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BOBA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CSPR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AZERO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HEART_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BOSON_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "OVR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HNT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MUBARAK_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "NAKA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ALEX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TOKEN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TRADE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "VAI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ORBS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "EMYC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HIPPO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ZPAY_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TLOS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ZEREBRO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XDB_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BAX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TRUMP_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ISLM_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ORAI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MNT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BIGTIME_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "FARTCOIN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "COOKIE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ERG_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "NIBI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SCRT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "GRIFFAIN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PEN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SFI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DAO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MYRO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CGPT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "IP_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "WMTX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MAJOR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HYPER_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LVVA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "VELO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "WAVES_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XEM_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ATH_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "VENOM_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HTX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CCD_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SYLO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ROUTE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "NYM_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "VINU_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "POPCAT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MASA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "X_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SXT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "USDD_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "VR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DEGEN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ARTFI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SFUND_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MOG_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SWEAT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "GMEE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XCN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DRIFT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "VINE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AERO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "VIRTUAL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DEFI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PONKE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BRETT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "WLFI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HYPE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SPX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "USELESS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "GIGA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HONEY_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "C_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MOODENG_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CHILLGUY_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "USDP_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "USTC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XEN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "WAN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "WBTC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SOPH_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HUMA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CRO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ICP_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "WIN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PRCL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SYRUP_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "FITFI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "RESOLV_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SPK_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "YZY_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CFG_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CARV_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "H_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "NPC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BLAST_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SIREN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "WOD_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "EQTY_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "FORT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ROOT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LINEA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MEMEFI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ELIZAOS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "OAS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AIXBT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BLUE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "VET_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ONDO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DCR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "C98_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "API3_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ALPINE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "NXPC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ONT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LUNC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "QUICK_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "STG_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ATA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ZRX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "NTRN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MIRA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MORPHO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BAND_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XNO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DUSK_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LSK_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "USDE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "USD1_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "KAIA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "FF_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XAN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AGLD_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BAT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "OXT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "RDNT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DASH_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "FLOW_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LIGHT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HFT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ID_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LQTY_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ARPA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SSV_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AEVO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TRU_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "GMX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "EPIC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "GTC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HEI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SFP_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "GNS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "JTO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "RPL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BDX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BONE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CYBER_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ICX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DEXE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "T_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MANA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MYRIA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "EDU_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "JST_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "FLUX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "QI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "UPO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "WAXL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ENJ_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "POND_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PYR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CWEB_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DEGO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "FXS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "KCS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "EWT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "YGG_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "QKC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AVA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XEC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TRAC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AWE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "OPUL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HYDRA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "NOM_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ZEN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "1INCH_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SAND_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "IOTA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ASTR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CETUS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "EVER_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CSIX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "GLMR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "VANRY_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MAGIC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CVX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BABY_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PENDLE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SAHARA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "OP_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "WELL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "FORTH_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CATI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "FET_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "FLAME_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AUCTION_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HEMI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LUNA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "RUNE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TAO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AQT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BSW_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SAFE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ACX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ME_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CAKE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HAEDAL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HOUSE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CKB_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PUMP_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ZENT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CRTS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HIFI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "VOXEL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ZBCN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MCRT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ZORA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "NEWT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HOME_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TREE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CORE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SUPRA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XCAD_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XAUT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LTC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MERL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "GOAT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MAV_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SPA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PZP_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SOMI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BOME_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SKY_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SIS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MLK_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BSV_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SWAP_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ORDI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BIFI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SYS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ALI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CAT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CXT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AVNT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "KAS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LMWR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SNX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BLUR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ERA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DYDX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "GMT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "KAITO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "EGLD_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MELANIA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LIKE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DYM_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LAYER_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TST_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ROSE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "A_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MUBI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AXS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ZIG_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SOLO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MON_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ELON_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ELA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PSTAKE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LWA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ACS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "RACA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XDC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "STBL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ASTER_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BARD_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "NKN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "POLYX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "OGN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "KNC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ILV_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "QNT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "COW_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "RONIN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "IMX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LUMIA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "REQ_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "NEO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PHA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "UNI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "VTHO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SEI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DIA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TFUEL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "IOTX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LDO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TON_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ETN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ETHFI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CTSI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ARKM_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CRV_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "KERNEL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ETC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "GAS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "FLR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "G_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ETH_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PERP_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ZK_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "NIL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DATA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "NMR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "OSMO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ENS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ACH_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PUNDIX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "RSR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TRB_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SHIB_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CHZ_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "USUAL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TRX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XAI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BCH_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SXP_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ENA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "S_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MASK_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "RAY_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "JUP_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LPT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SUSHI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "JASMY_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "D_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DOT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TNSR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HBAR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PROM_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TLM_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "FLOKI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SHELL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PORTAL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "NFT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SOL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "FTT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "KSM_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MOVE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "VANA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HIGH_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CFX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BMT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "COTI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PENGU_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TURBO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MINA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "STX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PEOPLE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ALICE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AUDIO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TIA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "USDC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ORCA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BIO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "UMA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MBL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BNB_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "KAVA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "IOST_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "WOO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SUN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "NEAR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "COMP_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DENT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DODO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DGB_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SUI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "WIF_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "WEN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "W_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XTZ_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SLP_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PAXG_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PARTI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "STRK_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "APE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XLM_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SOLV_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CVC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "GLM_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PNUT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ALGO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ONE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "YFI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BICO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AVAX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "FIL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "THETA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BTC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "INJ_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ADX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XPL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "FUN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "REZ_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AAVE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SKL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CHR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "GRT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "WLD_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TUSD_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ANKR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ZRO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HMSTR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MOVR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "STORJ_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ADA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "METIS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "POL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "EIGEN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LISTA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BB_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ARB_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DOGS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "INIT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "FIDA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PIXEL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LRC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "VRA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PEPE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TWT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XRP_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "STRAX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SCR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BERA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "LINK_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ZEC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BONK_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "NOT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SYN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MANTA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "WCT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "AMP_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "RVN_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "IO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TOWNS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "OM_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "RLC_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "APT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PROVE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DOGE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PUSH_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SUPER_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CELO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "RENDER_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ATOM_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CELR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BANANA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MEME_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ANIME_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PHIL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MIGGLES_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MAPO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "SD_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "EUL_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "UOS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XMR_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "BRISE_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "GARI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "NXRA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "WEMIX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "GRASS_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MOCA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "HOLO_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "TUT_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "A2Z_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ALKIMI_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "XRD_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "RSS3_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MBX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "CBK_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "DYP_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "PYUSD_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "MPLX_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      },
+      "ZETA_USDT": {
+        "position": null,
+        "qty": null,
+        "entry_price": null,
+        "stop_loss": null,
+        "entry_time": null
+      }
+    },
+    "timestamp": "2026-01-19 20:20:16"
+  }
+]
